@@ -1,3 +1,3 @@
 Hello, Git!
 
-i'm adding this from feature.branch
+I'm adding this from feature.branch.
